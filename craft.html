@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дерево Крафта — Lost Island</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Specific styles for the craft tree page */
+        .craft-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+            padding-bottom: 60px;
+        }
+        .craft-tier {
+            background: rgba(30, 41, 59, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            padding: 20px;
+            backdrop-filter: blur(5px);
+        }
+        .craft-tier h2 {
+            font-size: 1rem;
+            color: var(--accent-warm);
+            margin-bottom: 15px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .craft-item {
+            background: rgba(15, 23, 42, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            padding: 10px;
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+        }
+        .craft-item b {
+            display: block;
+            color: var(--text-main);
+            margin-bottom: 4px;
+        }
+        .craft-item span {
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            line-height: 1.3;
+        }
+        .craft-item.book {
+            border-style: dashed;
+            border-color: var(--accent-warm);
+            background: rgba(245, 158, 11, 0.1);
+        }
+        .craft-item.station {
+            border-width: 2px;
+            border-color: var(--accent-cool);
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-gradient"></div>
+    <div class="noise-overlay"></div>
+
+    <header class="header">
+        <div class="container">
+            <div class="logo">LOST ISLAND</div>
+            <nav>
+                <a href="index.html">Главная</a>
+                <a href="index.html#devlog">Devlog</a>
+                <a href="index.html#gallery">Галерея</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Дерево Крафта</h2>
+                <p style="color: var(--text-muted); margin-bottom: 30px;">
+                    Прогресс в игре выстроен в цепочку. Чтобы починить вертолёт, нужно собрать 8 узлов, 
+                    для каждого из которых требуются уникальные материалы, станки и чертежи. 
+                    Каждая ступень открывает новые возможности.
+                </p>
+
+                <div class="craft-container">
+                    <!-- Tier 0 -->
+                    <div class="craft-tier">
+                        <h2>Ур. 0: Базовые ресурсы</h2>
+                        <div class="craft-item">🪵 Дерево <span>Топор, руки</span></div>
+                        <div class="craft-item">🪨 Камень <span>Кирка, руки</span></div>
+                        <div class="craft-item">🫐 Ягоды <span>Руки</span></div>
+                        <div class="craft-item">🌾 Волокно <span>Трава, руки</span></div>
+                        <div class="craft-item">🟠 Смола <span>Хвойные, 25%</span></div>
+                        <div class="craft-item">⬛ Уголь <span>Пещеры</span></div>
+                        <div class="craft-item">🟠 Медь <span>KilRidge, кирка</span></div>
+                    </div>
+
+                    <!-- Tier 1 -->
+                    <div class="craft-tier">
+                        <h2>Ур. 1: Костёр</h2>
+                        <div class="craft-item book">📖 Чертёж «Ремёсла» <span>Рюкзак пилота</span></div>
+                        <div class="craft-item station">🔥 Костёр <span>5д + 3к</span></div>
+                        <div class="craft-item">🪵 Доска <span>2 дерева</span></div>
+                        <div class="craft-item">🪢 Верёвка <span>3 волокна</span></div>
+                        <div class="craft-item">🧱 Кирпич <span>Глина, обжиг</span></div>
+                        <div class="craft-item">🥣 Котелок <span>Глина 3</span></div>
+                        <div class="craft-item">🛢️ Бочка <span>6д + 2в</span></div>
+                    </div>
+
+                    <!-- Tier 2 -->
+                    <div class="craft-tier">
+                        <h2>Ур. 2: Горн</h2>
+                        <div class="craft-item book">📖 Чертёж «Кузнечество» <span>Пещера KilRidge</span></div>
+                        <div class="craft-item station">⚒️ Горн <span>10к + 6г + 3у</span></div>
+                        <div class="craft-item">🟠 Медный слиток <span>2м + 1у</span></div>
+                        <div class="craft-item">⚪ Железный слиток <span>2ж + 1у</span></div>
+                        <div class="craft-item">🔩 Стальной слиток <span>Молоток, мехи</span></div>
+                        <div class="craft-item">🔩 Проволока <span>Медь, молоток</span></div>
+                        <div class="craft-item">⛏️ Стальная кирка <span>Открывает железо</span></div>
+                    </div>
+
+                    <!-- Tier 3 -->
+                    <div class="craft-tier">
+                        <h2>Ур. 3: Верстак</h2>
+                        <div class="craft-item book">📖 Чертёж «Механика» <span>TwinHeads, племя</span></div>
+                        <div class="craft-item station">🛠️ Верстак <span>6д + 4к</span></div>
+                        <div class="craft-item">⚙️ Шестерня <span>Сталь 1</span></div>
+                        <div class="craft-item">🔘 Подшипник <span>Шестерня 2</span></div>
+                        <div class="craft-item">🔧 Гаечный ключ <span>Сталь 1</span></div>
+                        <div class="craft-item">🎒 Рюкзак +6 <span>Кожа 3</span></div>
+                        <div class="craft-item">🛶 Катер <span>Доски 10, пластина 4</span></div>
+                    </div>
+
+                    <!-- Tier 4 -->
+                    <div class="craft-tier">
+                        <h2>Ур. 4: Перегонный куб</h2>
+                        <div class="craft-item book">📖 Чертёж «Химия» <span>Грот Skyfall</span></div>
+                        <div class="craft-item station">🧪 Перегонный куб <span>6к + 2п</span></div>
+                        <div class="craft-item">🔒 Герметик <span>Смола 2, уголь 1</span></div>
+                        <div class="craft-item">🛢️ Топливо <span>Ягоды 5, дерево 2</span></div>
+                        <div class="craft-item">🔬 Приборы <span>Стекло, проволока</span></div>
+                    </div>
+
+                    <!-- Tier 5 -->
+                    <div class="craft-tier">
+                        <h2>Ур. 5: Авиация</h2>
+                        <div class="craft-item book">📖 Чертёж «Авиация» <span>Плато 165м</span></div>
+                        <div class="craft-item">① Двигатель <span>Пластин 4, гвозди 8</span></div>
+                        <div class="craft-item">② ГРМ <span>Шестерни, подшипник</span></div>
+                        <div class="craft-item">③ Ротор <span>Доски 6, пластина 2</span></div>
+                        <div class="craft-item">④ Бак <span>Пластин 2, герметик</span></div>
+                        <div class="craft-item">⑤-⑧ Панель, Свечи, Шасси, Топливо</div>
+                        <div class="craft-item station">🚁 Вертолёт <span>8/8 узлов = Победа</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Разработка на Godot 4.7 + C#.</p>
+        </div>
+    </footer>
+</body>
+</html>

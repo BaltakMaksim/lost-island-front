@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lost Island — Devlog</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Atmospheric Background -->
+    <div class="bg-gradient"></div>
+    <div class="noise-overlay"></div>
+
+    <header class="header">
+        <div class="container">
+            <div class="logo">LOST ISLAND</div>
+            <nav>
+                <a href="#about">Об игре</a>
+                <a href="#devlog">Devlog</a>
+                <a href="#gallery">Галерея</a>
+                <a href="craft.html" target="_blank">Дерево крафта</a>
+            </nav>
+            <a href="https://t.me/your_channel" class="btn btn-small" target="_blank">Telegram</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1 class="hero-title">Выживание.<br>Исследование.<br>Побег.</h1>
+                <p class="hero-sub">Инди-выживание на процедурном архипелаге. Строй, крафти, исследуй пещеры и построй вертолёт, чтобы сбежать.</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-value">7</span>
+                        <span class="stat-label">Островов</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">4x4</span>
+                        <span class="stat-label">Км (Skyfall)</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">172</span>
+                        <span class="stat-label">Метра высоты</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">Об Игре</h2>
+                <div class="cards-grid">
+                    <div class="card">
+                        <div class="card-icon">🏝️</div>
+                        <h3>Архипелаг</h3>
+                        <p>Исследуй острова от стартовой песчаной косы до гигантского Skyfall с горой в центре. Каждый остров уникален.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🔥</div>
+                        <h3>Крафт и Станки</h3>
+                        <p>От простого костра до полноценной кузницы. Изучай чертежи, собирай ресурсы и создавай сложные механизмы.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🦌</div>
+                        <h3>Охота и Выживание</h3>
+                        <p>Олени, волки и племена. Охоться, готовь еду, шьери одежду и следи за температурой тела.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="devlog" class="section">
+            <div class="container">
+                <h2 class="section-title">Devlog</h2>
+                <div class="devlog-list">
+                    <article class="devlog-entry">
+                        <div class="devlog-date">05.12.2026</div>
+                        <h3>Архипелаг и Деревья Крафта</h3>
+                        <p>Завершили генерацию архипелага: 7 островов, гора 172 метра. Расписали дерево крафта до вертолёта: теперь это не просто «нажми кнопку», а сложная цепочка из 80+ рецептов, требующая охоты, дубления кожи и строительства станков.</p>
+                        <a href="#" class="read-more">Читать полностью →</a>
+                    </article>
+                    <article class="devlog-entry">
+                        <div class="devlog-date">04.12.2026</div>
+                        <h3>Плот и Вертолёт</h3>
+                        <p>Плот стал полноценным транспортом с физикой и системой посадки. Вертолёт на вершине Skyfall — финал игры. Теперь для его починки нужно найти чертежи и собрать компоненты.</p>
+                        <a href="#" class="read-more">Читать полностью →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="section">
+            <div class="container">
+                <h2 class="section-title">Галерея</h2>
+                <div class="gallery-grid">
+                    <!-- Using placeholders that mimic the game screenshots -->
+                    <div class="gallery-item" style="background-image: url('assets/raft_deck.jpg');"></div>
+                    <div class="gallery-item" style="background-image: url('assets/skyfall_mtn.jpg');"></div>
+                    <div class="gallery-item" style="background-image: url('assets/cave_main.jpg');"></div>
+                    <div class="gallery-item" style="background-image: url('assets/grass_dense.jpg');"></div>
+                </div>
+                <p class="gallery-note">Для полного эффекта скопируйте файлы <code>pg_*.png</code> в папку <code>assets</code>.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Разработка на Godot 4.7 + C#.</p>
+            <p>Связь: <a href="https://t.me/your_channel">Telegram</a> | <a href="https://github.com/BaltakMaksim/lost-island">GitHub</a></p>
+        </div>
+    </footer>
+</body>
+</html>

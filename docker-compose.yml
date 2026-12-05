@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  lost-island-site:
+    build: .
+    container_name: lost-island-site
+    restart: unless-stopped
+    ports:
+      - "8080:80"  # Доступ: http://your-vps-ip:8080
+    volumes:
+      - ./site:/usr/share/nginx/html:ro
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    networks:
+      - lost-island-net
+
+networks:
+  lost-island-net:
+    driver: bridge
